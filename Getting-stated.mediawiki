@@ -1,4 +1,3 @@
-__TOC__
 = Installing the application =
 # First of all, download the last release from [https://github.com/weto91/kindle-cover-fixer/releases/last HERE] (Download the Kindle_Cover_Fixer_setup_2_X.zip file)
 # Then, right click on the downloaded file and select "Unzip here". A new folder called "Kindle_Cover_Fixer_setup_2_X" will be created on the same folder where the zip is located.

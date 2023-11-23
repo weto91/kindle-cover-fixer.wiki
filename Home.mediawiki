@@ -9,7 +9,7 @@
 After the Installing procedure, double click on the shortcut in your desktop. Thats all 😆 
 
 = Application interface =
-[[https://raw.githubusercontent.com/weto91/kindle-cover-fixer/check_kindle_books/Images/app_interface.png | alt=appInterface]]
+[[https://raw.githubusercontent.com/weto91/kindle-cover-fixer/main/Images/app_interface.png | alt=appInterface]]
 This is the main application view. As you can see, there are some controls with colorful squares:
 * RED SQUARE: This is where your listed libraries appear. If you click here, you will be able to see the rest of the libraries in case you have more than one.
 * ORANGE SQUARE: When you press this button, the list generated in YELLOW SQUARE will be generated. This list is the list of the books on the selected library. Those are the books for which we are going to fix the covers (as long as the "Passed" column is true), for this column to be true, the following points must be met:
@@ -19,7 +19,7 @@ This is the main application view. As you can see, there are some controls with 
 * GREEN SQUARE:This is the button that will generate the corrected covers and place them in the Output directory (%APPDATA%/Kindle Cover Fixer/Output)
 
 The application will also have a series of interesting information elements. Let's see them:
-[[https://raw.githubusercontent.com/weto91/kindle-cover-fixer/check_kindle_books/Images/app_interface_inf.png | alt=appInterfaceInf]]
+[[https://raw.githubusercontent.com/weto91/kindle-cover-fixer/main/Images/app_interface_inf.png | alt=appInterfaceInf]]
 * RED SQUARE: Here you can see the final result of each task. In case there are covers that are not going to be transferred or have not been transferred, we can see it here.
 * ORANGE SQUARE: This is a simple progress bar, It will be filled in as the executed task progresses.
 * GREEN SQUARE: Here you can see if you have or not any kindle connected.

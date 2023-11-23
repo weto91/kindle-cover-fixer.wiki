@@ -32,6 +32,15 @@ This application has been developed by a single person, so it is possible that i
 * Check the list generated after clicking the "Generate Covers" button for any "Failure" in the last column.
 If any of these steps are taken, the following may occur:
 * The book does not have UUID, therefore the application will not be able to fix the cover, try to get the book with UUID.
-*The book does not have a cover, so there is nothing to fix.
+* The book does not have a cover, so there is nothing to fix.
+
+also
+
+Since you moved the book from the Caliber library until you tried to generate the cover, the book may have been modified:
+* The metadata may have been modified
+* It has been possible to modify the book itself
+* It has been possible to convert the book format
+
+In this case, the solution is simple: Transfer the book back to the Kindle, then run Kindle Cover Fixer again, generate the covers, and send them to your Kindle.
 
 If you have reviewed the above and it does not work, open a new issue in the repository explaining your problem and attach the log of the application that is in the %APPDATA%/Kindle Cover Fixer directory on your computer. As soon as possible, we will help you.

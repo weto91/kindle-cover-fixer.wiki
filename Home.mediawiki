@@ -17,6 +17,7 @@ This is the main application view. As you can see, there are some controls with 
 ** The book has Cover (The cover that you can see in Calibre)
 * YELLOW SQUARE: The list of books with which the application will work will appear here. You will see that the table is different if you press the "Find books" button and the "Generate Covers" button, this is because the information it will give us is always that of the action we execute.
 * GREEN SQUARE:This is the button that will generate the corrected covers and place them in the Output directory (%APPDATA%/Kindle Cover Fixer/Output)
+* NOT APPEARING: At the left of the GREEN SQUARE there is also a button to transfer the files to your Kindle. This button will only be pressed if there are books in common between your Kindle and the library you are selecting.
 
 The application will also have a series of interesting information elements. Let's see them:
 [[https://raw.githubusercontent.com/weto91/kindle-cover-fixer/main/Images/app_interface_inf.png | alt=appInterfaceInf]]
@@ -28,7 +29,7 @@ The application will also have a series of interesting information elements. Let
 = Problem resolution =
 This application has been developed by a single person, so it is possible that in some certain environments it may fail. If this is your case, do not hesitate to open a new issue in the repository. Please review the code of conduct beforehand
 == The application does not generate all covers ==
-* Check the list generated after clicking the "Find Books" button for any "false" in the "Passed" column
+* Check the list generated after clicking the "Find Books" button for any "NO" in the "Transferrable" column
 * Check the list generated after clicking the "Generate Covers" button for any "Failure" in the last column.
 If any of these steps are taken, the following may occur:
 * The book does not have UUID, therefore the application will not be able to fix the cover, try to get the book with UUID.

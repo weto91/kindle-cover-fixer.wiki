@@ -1,47 +1,67 @@
-= Installing the application =
-# First of all, download the last release from [https://github.com/weto91/kindle-cover-fixer/releases/last HERE] (Download the Kindle_Cover_Fixer_setup_2_X.zip file)
-# Then, right click on the downloaded file and select "Unzip here". A new folder called "Kindle_Cover_Fixer_setup_2_X" will be created on the same folder where the zip is located.
-# Copy the new folder extracted from the zip file to a location where it will not bother you. The normal thing would be to copy it to C:\Program Files
-# Go inside the new folder and right click on "Kindle Cover Fixer V2.exe" (Is the file with the beautiful icon  :smile:). And select "Create shortcut"
-# Copy the new created shorcut in this folder and paste it in your desktop or where you like.
+= Application requirements =
+The app doesn't have many requirements, but there are a few:
+* Windows 7 or higher
+* Have a Kindle connected to the PC.
+* Have caliber installed on your PC, and be the application you use to transfer books to your Kindle.
 
-= Launching the application =
-After the Installing procedure, double click on the shortcut in your desktop. Thats all 😆 
+= Generate covers, step by step =
+* Open the app
+* Select the appropriate Caliber library
+* Click on "Find books"
+* When activated, click on "Generate covers"
+* When activated, Click "Transfer to Kindle"
+* Enjoy
 
-= Application interface =
-[[https://raw.githubusercontent.com/weto91/kindle-cover-fixer/main/Images/app_interface.png | alt=appInterface]]
-This is the main application view. As you can see, there are some controls with colorful squares:
-* RED SQUARE: This is where your listed libraries appear. If you click here, you will be able to see the rest of the libraries in case you have more than one.
-* ORANGE SQUARE: When you press this button, the list generated in YELLOW SQUARE will be generated. This list is the list of the books on the selected library. Those are the books for which we are going to fix the covers (as long as the "Passed" column is true), for this column to be true, the following points must be met:
-** The book has UUID (Normally everyone has them, unless they are corrupt.)
-** The book has Cover (The cover that you can see in Calibre)
-* YELLOW SQUARE: The list of books with which the application will work will appear here. You will see that the table is different if you press the "Find books" button and the "Generate Covers" button, this is because the information it will give us is always that of the action we execute.
-* GREEN SQUARE:This is the button that will generate the corrected covers and place them in the Output directory (%APPDATA%/Kindle Cover Fixer/Output)
-* NOT APPEARING: At the left of the GREEN SQUARE there is also a button to transfer the files to your Kindle. This button will only be pressed if there are books in common between your Kindle and the library you are selecting.
-
-The application will also have a series of interesting information elements. Let's see them:
-[[https://raw.githubusercontent.com/weto91/kindle-cover-fixer/main/Images/app_interface_inf.png | alt=appInterfaceInf]]
-* RED SQUARE: Here you can see the final result of each task. In case there are covers that are not going to be transferred or have not been transferred, we can see it here.
-* ORANGE SQUARE: This is a simple progress bar, It will be filled in as the executed task progresses.
-* GREEN SQUARE: Here you can see if you have or not any kindle connected.
-* BLUE SQUARE: Here you can see the application version and if its up to date or not.
 
 = Problem resolution =
-This application has been developed by a single person, so it is possible that in some certain environments it may fail. If this is your case, do not hesitate to open a new issue in the repository. Please review the code of conduct beforehand
-== The application does not generate all covers ==
-* Check the list generated after clicking the "Find Books" button for any "NO" in the "Transferrable" column
-* Check the list generated after clicking the "Generate Covers" button for any "Failure" in the last column.
-If any of these steps are taken, the following may occur:
-* The book does not have UUID, therefore the application will not be able to fix the cover, try to get the book with UUID.
-* The book does not have a cover, so there is nothing to fix.
+Kindle Cover Fixer is an application in development, so it may contain typos, errors or even bugs. If you find any, do not hesitate to tell me about it by opening a new issue in the repository, I will greatly appreciate it!
 
-also
+However, many times we can encounter problems that are not related to the application, the process of obtaining covers and sending them to Kindle, although it may seem like a simple task, it is not, it implies a certain order when it comes to maintaining our caliber library (at least until a future version in which we are able to control all possible variations)
 
-Since you moved the book from the Caliber library until you tried to generate the cover, the book may have been modified:
-* The metadata may have been modified
-* It has been possible to modify the book itself
-* It has been possible to convert the book format
+Next, the most typical problems and how to solve them will be explained.
 
-In this case, the solution is simple: Transfer the book back to the Kindle, then run Kindle Cover Fixer again, generate the covers, and send them to your Kindle.
+== All buttons are gray ==
+=== [FIND BOOKS] ===
+* The application will enable the "Find books" button only when it detects that a Kindle device has been connected to the PC.
+* Connecting a Kindle device is an essential requirement for the application to work correctly.
+* Unplugging the device while the app is running may cause the process to fail.
+=== [GENERATE COVERS] ===
+* This button will only be activated when the "[FIND BOOKS]" process finishes.
+* If no book is found on Kindle, the button will NOT be activated.
+* If all the books found have problems, the button will not be activated
+* When you start this process, only covers of the books that are on the device and that do not have problems will be generated.
+=== [TRANSFER TO KINDLE] ===
+* This button will only be activated if covers have been generated.
+* The button will activate if it detects the Kindle connected to the PC.
 
-If you have reviewed the above and it does not work, open a new issue in the repository explaining your problem and attach the log of the application that is in the %APPDATA%/Kindle Cover Fixer directory on your computer. As soon as possible, we will help you.
+== In the table there are books in which the UUID does not appear ==
+When you download books from the Internet, they are normally modified by a publisher that previously removes the DRM, this means that sometimes the UUID of the book is also removed.
+
+It may also happen that it appears blank because a suitable format (.mobi or .azw3) is not found.
+
+Caliber has the ability to fix these problems, but it does not do so automatically. To resolve it, follow the following steps on "UUID / FORMAT"
+
+To always have the books correctly ordered, taking up less disk space and always ready to generate covers with Kindle Cover Fixer, the best way would be to have all the books in your Kindle library in the same format (.mobi or .azw3) and synchronize them to your Kindle once you have them this way.
+
+New functionality is currently being developed in Kindle Cover Fixer to not depend on this manual process. It will be available in future versions.
+
+=== Problems column ===
+The application has a "Problems" column, which will display the 3 types of problems that make it impossible to generate a cover page. Below we explain how to solve each of them:
+== COVER ==
+This problem means that the book does not have a cover. To fix it, follow these steps:
+* Search Google for the cover you want your book to have and download it.
+*Go to Caliber and right click on the book
+* Select the option "Modify metadata / Modify metadata separately"
+* In the new window, within the "Cover" section click on the "Explore" button.
+* Select the cover that you have previously downloaded.
+* Click "ok"
+Once this is done, you can run Kindle Cover fixer again, this problem will not appear again in the book you fix.
+
+== UUID / FORMAT ==
+* Select the book without UUID in Caliber
+* Choose "Convert Books / Convert Separately".
+* Select a different format than the one the book currently has and convert it
+* Remove old book formatting
+* Convert the book to old format (if desired)
+* Delete the format you first converted it to
+* Send the book back to your Kindle

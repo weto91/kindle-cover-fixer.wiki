@@ -45,9 +45,9 @@ To always have the books correctly ordered, taking up less disk space and always
 
 New functionality is currently being developed in Kindle Cover Fixer to not depend on this manual process. It will be available in future versions.
 
-=== Problems column ===
+== Problems column ==
 The application has a "Problems" column, which will display the 3 types of problems that make it impossible to generate a cover page. Below we explain how to solve each of them:
-== COVER ==
+=== COVER ===
 This problem means that the book does not have a cover. To fix it, follow these steps:
 * Search Google for the cover you want your book to have and download it.
 *Go to Caliber and right click on the book
@@ -57,7 +57,7 @@ This problem means that the book does not have a cover. To fix it, follow these 
 * Click "ok"
 Once this is done, you can run Kindle Cover fixer again, this problem will not appear again in the book you fix.
 
-== UUID / FORMAT ==
+=== UUID / FORMAT ===
 * Select the book without UUID in Caliber
 * Choose "Convert Books / Convert Separately".
 * Select a different format than the one the book currently has and convert it
